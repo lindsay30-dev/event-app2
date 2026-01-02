@@ -35,3 +35,4 @@ Plateforme web créée avec TypeScript permettant aux utilisateurs de concevoir,
 | Tableaux de bord analytiques | ✅ Opérationnelle | Résumés chiffrés |
 
 "# event-management-app1" 
+"# event-management-app1" 
