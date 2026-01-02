@@ -34,3 +34,4 @@ Plateforme web créée avec TypeScript permettant aux utilisateurs de concevoir,
 | Moteur de recherche | ✅ Opérationnelle | Requêtes instantanées |
 | Tableaux de bord analytiques | ✅ Opérationnelle | Résumés chiffrés |
 
+"# event-management-app1" 
