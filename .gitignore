@@ -1,0 +1,31 @@
+# 🔧 Dépendances
+node_modules/
+
+# 🏗️ Compilation TypeScript
+dist/
+*.js
+*.js.map
+
+# 🖥️ Environnement
+.env*
+.secrets
+
+# 💻 IDE/Éditeurs
+.vscode/
+.idea/
+.DS_Store
+
+# 📦 Fichiers système
+Thumbs.db
+desktop.ini
+
+# 🧪 Tests
+coverage/
+
+# 🗄️ Base locale
+*.db
+
+# 📱 Cache
+.cache/
+tmp/
+temp/
